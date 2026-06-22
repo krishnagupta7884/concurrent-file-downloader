@@ -1,0 +1,4 @@
+# Sample URLs for testing the concurrent downloader
+https://raw.githubusercontent.com/python/cpython/main/README.rst
+https://raw.githubusercontent.com/torvalds/linux/master/README
+https://raw.githubusercontent.com/nodejs/node/main/README.md
